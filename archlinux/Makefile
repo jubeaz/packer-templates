@@ -1,4 +1,4 @@
-HEADLESS=true
+HEADLESS=false
 VERSION=archlinux-x86_64
 TEMPLATE_NAME=jubeaz
 init:

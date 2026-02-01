@@ -3,7 +3,7 @@ set -eu
 
 ${tpl_hostname}() {
     export HAS_SWAP='true'
-    export SWAP_LV="/dev/${tpl_vg}/swap"
+    export SWAP_LV="/dev/mapper/${tpl_vg}-swap"
     export IS_ENCRYPTED='false'
     export ENCRYPT_PART=''
     export ENCRYPT_VG=''

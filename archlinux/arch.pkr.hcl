@@ -17,7 +17,7 @@ packer {
 }
 
 build {
-  sources = ["source.qemu.archlinux-bios", "source.virtualbox-iso.archlinux-bios", "source.virtualbox-iso.archlinux-uefi"]
+  sources = ["source.qemu.archlinux-bios","source.qemu.archlinux-uefi", "source.virtualbox-iso.archlinux-bios", "source.virtualbox-iso.archlinux-uefi"]
 
   provisioner "shell" {
     inline = [

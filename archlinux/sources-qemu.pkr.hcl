@@ -43,6 +43,7 @@ source "qemu" "archlinux-bios" {
                        packer_user = "${var.packer_user}"
                      }
                    )
+     "/install-base.sh" = file("${path.root}/srv/files/install-base.sh")
      "/prepare.sh" = templatefile(
                      "${path.root}/srv/prepare-bios.sh.pkrtpl", 
                      {
@@ -76,6 +77,7 @@ source "qemu" "archlinux-bios" {
     "/usr/bin/curl -O http://{{ .HTTPIP }}:{{ .HTTPPort }}/enable-ssh.sh<enter><wait2>",
     "/usr/bin/curl -O http://{{ .HTTPIP }}:{{ .HTTPPort }}/prepare.sh<enter><wait2>",
     "/usr/bin/curl -O http://{{ .HTTPIP }}:{{ .HTTPPort }}/hosts<enter><wait2>",
+    "/usr/bin/curl -o /usr/local/bin/install-base.sh http://{{ .HTTPIP }}:{{ .HTTPPort }}/install-base.sh <enter><wait2>",
     "/usr/bin/bash ./enable-ssh.sh ${var.packer_password}<enter>"
   ]
 }
