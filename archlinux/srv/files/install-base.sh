@@ -41,7 +41,7 @@ USE_UUID=${USE_UUID:-'false'}
 
 
 #BASE_PKGS="gptfdisk rng-tools reflector lsof bash-completion openssh rsync ufw apparmor firejail libpwquality rkhunter arch-audit man-db mlocate pacman-contrib ansible"
-BASE_PKGS="gptfdisk rng-tools reflector lsof bash-completion openssh rsync ufw libpwquality mlocate pacman-contrib ansible git vim python python-cryptography"
+BASE_PKGS="gptfdisk rng-tools reflector lsof bash-completion openssh rsync ufw libpwquality mlocate pacman-contrib ansible git vim python python-cryptography pciutils usbutils"
 
 if [ "${WITH_WIFI}" == "true" ] ; then
   echo ">>>> install-base.sh: Compute wifi packages"
