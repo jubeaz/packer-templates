@@ -87,5 +87,5 @@ build:
 		-var-file $(OS_V_VARFILE) \
 		-only=${TARGET} .
 deploy: 
-	vagrant box add $(BOXNAME) ./boxes/$(BOXNAME).box --force
+	vagrant box add -provider libvirt --name $(BOXNAME) --force ./boxes/$(BOXNAME).box 
 
